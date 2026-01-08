@@ -5,7 +5,7 @@ from smolagents import LiteLLMModel
 # model = InferenceClientModel()
 model = LiteLLMModel(
     model_id="azure/gpt-4.1-mini",
-    api_key="DfhiwhpbHpScokDatNFuxx8Zdc2kDymXkMnTyQXLmIzy3YYUSV2tJQQJ99BBACfhMk5XJ3w3AAABACOGncdL",
+    api_key=
     api_version="2024-10-21",
     base_url="https://sbc-openai.openai.azure.com/",
 )
